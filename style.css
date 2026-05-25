@@ -1,0 +1,68 @@
+.stApp{
+    background: linear-gradient(
+        135deg,
+        #f4f7fb,
+        #eaf0f6
+    );
+    min-height:100vh;
+    font-family:'Segoe UI',sans-serif;
+    color: #111827;
+}
+
+.card{
+    background-color:#ffffff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(15,23,42,0.06);
+    margin-bottom:20px;
+    border-left:4px solid #2563eb;
+}
+
+.card p{
+    color:#111827;
+    line-height:1.6;
+}
+
+h1,h2,h3{
+    color:#0f172a;
+    margin-top:0;
+}
+
+h1{
+    font-size:2.2em;
+    margin-bottom:8px;
+}
+
+h2,h3{
+    color:#0b2a4a;
+}
+
+div[data-testid="metric-container"]{
+    background-color:#ffffff;
+    border-radius:14px;
+    padding:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Improve dataframe/table readability */
+.stDataFrame, .stTable, table.dataframe, .dataframe {
+    background: #ffffff !important;
+    color: #0b1724 !important;
+}
+
+/* Table header */
+table.dataframe thead th {
+    background: #f3f4f6 !important;
+    color: #0b1724 !important;
+}
+
+.prediction-box{
+    background:#111827;
+    padding:18px;
+    border-radius:10px;
+    text-align:center;
+    font-size:20px;
+    font-weight:600;
+    color:#ffffff;
+    margin-top:15px;
+}
